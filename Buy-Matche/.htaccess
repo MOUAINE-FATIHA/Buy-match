@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /Buy-Matche/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /Buy-Matche/uploads/404.php [L]
